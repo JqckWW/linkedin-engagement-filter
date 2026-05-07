@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LinkedIn Engagement Filter</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header>
+        <h1>Engagement Filter</h1>
+        <p id="status" class="status">LinkedIn tab not detected</p>
+      </header>
+
+      <label class="toggle-row">
+        <span>Filter posts</span>
+        <input id="enabled" type="checkbox">
+      </label>
+
+      <label class="field">
+        <span>Strictness</span>
+        <select id="strictness">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+      </label>
+
+      <section class="stats" aria-label="Current page statistics">
+        <div>
+          <strong id="scanned">0</strong>
+          <span>Scanned</span>
+        </div>
+        <div>
+          <strong id="blurred">0</strong>
+          <span>Blurred</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

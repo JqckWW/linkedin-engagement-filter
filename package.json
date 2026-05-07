@@ -1,0 +1,10 @@
+{
+  "name": "linkedin-engagement-filter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chrome extension that locally blurs likely engagement-farming posts on LinkedIn.",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "devDependencies": {}
+}
