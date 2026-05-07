@@ -9,7 +9,7 @@ This extension is not packaged in the Chrome Web Store yet. Install it locally a
 ### From A Git Clone
 
 ```sh
-git clone https://github.com/YOUR_USERNAME/linkedin-engagement-filter.git
+git clone https://github.com/JqckWW/linkedin-engagement-filter.git
 cd linkedin-engagement-filter
 ```
 
